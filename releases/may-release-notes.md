@@ -9,7 +9,8 @@
 
 ## Included Features
 
-(none yet)
+- Tomato Soup recipe
+- Chocolate Chip Cookie recipe
 
 ## Bug Fixes
 
