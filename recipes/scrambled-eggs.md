@@ -11,7 +11,7 @@
 - 2 tablespoons milk
 - 1/4 teaspoon salt
 - 1/4 teaspoon black pepper
-- 1 tablespoon fresh parseley, chopped (optional garnish)
+- 1 tablespoon fresh parsley, chopped (optional garnish)
 
 ## Instructions
 
@@ -20,7 +20,7 @@
 3. Pour in the egg mixture. Let it sit for 30 seconds.
 4. Using a spatula, gently push the eggs from the edges toward the center.
 5. Continue folding until eggs are just set but still slightly glossy.
-6. Remove from heat. Garnish with parseley if desired.
+6. Remove from heat. Garnish with parsley if desired.
 7. Serve immediately.
 
 ## Notes
