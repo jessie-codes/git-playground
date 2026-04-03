@@ -1,6 +1,7 @@
 # Recipe Index
 
-| Recipe | Category | Difficulty |
-|--------|----------|------------|
-| Classic Scrambled Eggs | Breakfast | Easy |
-| Tomato Soup | Lunch | Easy |
+| Recipe                 | Category  | Difficulty |
+|------------------------|-----------|------------|
+| Chocolate Chip Cookies | Dessert   | Medium     |
+| Classic Scrambled Eggs | Breakfast | Easy       |
+| Tomato Soup            | Lunch     | Easy       |
