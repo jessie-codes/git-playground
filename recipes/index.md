@@ -1,5 +1,5 @@
 # Recipe Index
 
-| Recipe | Category | Difficulty |
-|--------|----------|------------|
-| Classic Scrambled Eggs | Breakfast | Easy |
+| Recipe                 | Category  | Difficulty |
+|------------------------|-----------|------------|
+| Classic Scrambled Eggs | Breakfast | Easy       |
